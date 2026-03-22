@@ -1,0 +1,36 @@
+html{
+    background-color: palevioletred;
+    font-family: monospace;
+    
+}
+h1{
+  color: white;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 35px;
+  letter-spacing: normal;
+  line-height: initial;
+}
+ p{
+    font-family: monospace;
+    font-size: 20px;
+    text-align: center;
+    word-spacing: normal;
+ }
+
+ ul{
+    font-size: 20px;
+    font-style: inherit;
+ }
+
+ ol{
+    font-size: 20px;
+    font-style: inherit;
+ }
+
+ img{
+    width: 500px;
+    height: 400px;
+ }
